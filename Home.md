@@ -7,6 +7,7 @@ https://github.com/dereuromark/cakephp-feedback
 Key additions:
 
 - **Security fix** See only own screenshots (using session_id() in filename)
+- **Security fix** XSS in display removed => h() for all user input
 - smaller tab on the side by default (takes away too much of the screen)
 - escape key to close
 - use store engines via interface for SOLID and easier extendability
